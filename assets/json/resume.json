@@ -91,7 +91,7 @@
       "icon": "fa-solid fa-hashtag",
       "keywords": [
         "REST APIs",
-        "AWS (ECS, ECR, DynamoDB, VPC, IAM)",
+        "AWS (ECS, ECR, DynamoDB, VPC, IAM, QuickSight)",
         "Terraform",
         "Docker",
         "Helm",
@@ -101,6 +101,7 @@
         "Kubernetes",
         "GitHub Actions (CI/CD)",
         "Prometheus",
+        "Tableau",
         "Linux",
         "Git",
         "Puppet (Hiera)",
@@ -147,6 +148,17 @@
       "highlights": [
         "Provisioned full AWS infrastructure with Terraform: custom VPC, subnets, Internet Gateway, route tables, security groups, ECS cluster, ECR repository, and DynamoDB table.",
         "Applied least-privilege IAM: separated ECS execution role (ECR pull) from task role scoped to DynamoDB GetItem/PutItem on a single table ARN; validated with a pytest suite."
+      ]
+    },
+    {
+      "name": "E-Commerce Supply Chain Analysis",
+      "summary": "Analyzed 100k+ retail orders in PostgreSQL using Redshift-compatible SQL to surface fulfillment rates, average lead times, and demand trends by product category.",
+      "startDate": "2026-08-01",
+      "endDate": "2026-08-14",
+      "url": "https://github.com/afan104/olist-orders-analysis",
+      "highlights": [
+        "Built a QuickSight dashboard visualizing fulfillment rate, lead time by category, and order volume trends.",
+        "Validated regional delivery performance variance with a t-test (p < 0.05) and tested order status distribution differences with Chi-squared analysis using Python/scipy."
       ]
     },
     {
