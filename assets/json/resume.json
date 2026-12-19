@@ -37,6 +37,7 @@
       "position": "Server Systems Software Engineer, Operational Data Platform",
       "url": "https://www.epic.com/",
       "startDate": "2025-06-01",
+      "endDate": "2026-11-01",
       "highlights": [
         "Developed Go+Gin and Ruby on Rails REST APIs and a React/TypeScript portal for VM fleets, used by 10+ teams.",
         "Owned reliability/security foundations: failover design, observability, credentials + OAuth2 pipeline for service backends.",
@@ -127,10 +128,19 @@
       "icon": ""
     }
   ],
+  "awards": [
+    {
+      "title": "Best Diversity, Equity & Inclusion",
+      "date": "2024-10-11",
+      "awarder": "MLH Open Source Hackfest",
+      "url": "https://github.com/afan104/GazeMouse-Accessibility",
+      "summary": "Built Eyem Watching You, a real-time eye-tracking mouse controller (OpenCV, dlib, Flask) with multithreaded calibration and smoothing for stable cursor control."
+    }
+  ],
   "projects": [
     {
       "name": "Kubernetes Secret Rotation Operator",
-      "summary": "Java 21 Kubernetes operator (Java Operator SDK, fabric8) with a level-triggered reconciler managing a custom RotatingSecret CRD; generates credentials via SecureRandom, writes to native Secrets with owner references for cascade deletion, and requeues itself for the next rotation.",
+      "summary": "Java 21 Kubernetes operator (Java Operator SDK, fabric8) with a reconciler managing a custom RotatingSecret CRD; generates credentials written to native Secrets with owner references for cascade deletion, and requeues for next rotation.",
       "startDate": "2026-07-08",
       "endDate": "2026-07-24",
       "url": "https://github.com/afan104/K8s-SecretRotator",
@@ -146,8 +156,8 @@
       "endDate": "2026-07-05",
       "url": "https://github.com/afan104/URL-Shortener-AWS",
       "highlights": [
-        "Provisioned full AWS infrastructure with Terraform: custom VPC, subnets, Internet Gateway, route tables, security groups, ECS cluster, ECR repository, and DynamoDB table.",
-        "Applied least-privilege IAM: separated ECS execution role (ECR pull) from task role scoped to DynamoDB GetItem/PutItem on a single table ARN; validated with a pytest suite."
+        "Provisioned full AWS infrastructure with Terraform: custom VPC, subnets, Internet Gateway, route tables, security groups, ECS cluster, ECR repository, and DynamoDB table, enabling reproducible one-command deploys and teardowns.",
+        "Applied least-privilege IAM: separated ECS execution role (ECR pull) from task role scoped to DynamoDB GetItem/PutItem on a single table ARN; validated with a pytest suite covering redirect flow, 404 handling, and Pydantic input validation."
       ]
     },
     {
@@ -157,7 +167,7 @@
       "endDate": "2026-08-14",
       "url": "https://github.com/afan104/olist-orders-analysis",
       "highlights": [
-        "Built a QuickSight dashboard visualizing fulfillment rate, lead time by category, and order volume trends.",
+        "Built a QuickSight dashboard visualizing 3-4 KPIs including fulfillment rate, lead time by category, and order volume trends.",
         "Validated regional delivery performance variance with a t-test (p < 0.05) and tested order status distribution differences with Chi-squared analysis using Python/scipy."
       ]
     },
